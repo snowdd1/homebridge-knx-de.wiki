@@ -1,4 +1,4 @@
-Da ich selbst der Empfehlung des Homebridge-Autors Nick Farina nicht gefolgt bin und homebridge und die Plug-ins als Root "global" installiert habe, sondern als user "pi" eine komplette nicht-root-Umgebung für Homebridge verwende - und das mit Erfolg! - stelle ich mal kurz die Schritte dar, die gebraucht werden, um Homebridge auf dem Raspi als Service laufen zu lassen - dass heißt, er startet nach einen Reboot automatisch wieder.
+Da ich selbst der Empfehlung des Homebridge-Autors Nick Farina **nicht** gefolgt bin und homebridge und die Plug-ins als **nicht** Root "global" installiert habe, sondern als user "pi" eine komplette nicht-root-Umgebung für Homebridge verwende - und das mit Erfolg! - stelle ich mal kurz die Schritte dar, die gebraucht werden, um Homebridge auf dem Raspi als Service laufen zu lassen - dass heißt, er startet nach einen Reboot automatisch wieder.
 
 
 _Also los!_
@@ -55,9 +55,9 @@ Node installieren:
 
 homebridge und homebridge-knx:
 
-`npm install homebridge` 
-
-`npm install homebridge-knx`
+`npm install homebridge`   
+`npm install homebridge-knx`  
+*(Hier weichen wir von der Homebridge-Anleitung ab, da diese empfiehlt homebridge global zu installieren, was aber wieder andere Probleme verursacht. Wir installieren homebridge und homebridge-Knx als User pi im home-Verzeichnis des Nutzers pi.)* 
 
 _*An dieser Stelle kann die eigene config.json eingerichtet werden*_
 
