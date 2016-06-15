@@ -1,1 +1,1 @@
-Hier steht ein Cuszom Footer von GitHub. Toll!
+Das deutschsprachige homebridge-KNX-Forum!
