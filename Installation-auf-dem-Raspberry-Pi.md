@@ -39,19 +39,19 @@ Wir wollen das Raspbian für einen headless-Server (also ohne einen eigenen Moni
 
 - Nach dem Reboot aktualisieren wir mal alles was so neu sein könnte:
 
-`sudo apt-get update`
-
-`sudo apt-get upgrade`
-
-`sudo apt-get dist-upgrade`
+`sudo apt-get update`  
+`sudo apt-get upgrade`  
+`sudo apt-get dist-upgrade`  
 
 ## nodeJS und Homebridge installieren
-Ein paar grundlegende Pakete installieren:
+Ein paar grundlegende Pakete installieren:  
 `sudo apt-get install libavahi-compat-libdnssd-dev git`
 
 Node installieren: 
-- Paketquelle hinzufügen: `curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash - `
-- und installieren: `sudo apt-get install nodejs`
+- Paketquelle hinzufügen:  
+`curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash - `
+- und installieren:  
+`sudo apt-get install nodejs`
 
 homebridge und homebridge-knx:
 
@@ -65,7 +65,7 @@ _*An dieser Stelle kann die eigene config.json eingerichtet werden*_
 
 Seit *systemd* das alte SysVInit abgelöst hat, gehen manche Dinge doch etwas einfacher - wenn Dr. Google einem die richtigen Seiten zeigt! Danke an [Johann Richard](https://gist.github.com/johannrichard/0ad0de1feb6adb9eb61a/)!
 
-Wir erzeugen also eine Service-Definition und kopieren den Inhalt von unten da rein:
+Wir erzeugen also eine Service-Definition und kopieren den Inhalt von unten da rein:  
 `sudo nano /etc/systemd/system/homebridge.service`
 
 ````
@@ -86,7 +86,8 @@ Restart=always
 WantedBy=multi-user.target
 ````
 
-Dann müssen wir dem user "pi" noch erlauben das Syslog zu nutzen: `sudo usermod -a -G systemd-journal pi`
+Dann müssen wir dem user "pi" noch erlauben das Syslog zu nutzen:  
+`sudo usermod -a -G systemd-journal pi`
 
 Service aktivieren: `sudo systemctl enable homebridge`
 und starten: `sudo systemctl start homebridge`
@@ -96,7 +97,8 @@ und starten: `sudo systemctl start homebridge`
 In diesem Fall einmal `sudo systemctl disable homebridge` eingeben damit die Endlosschleife beendet wird, und dann eine gültige config.json erstellen.
 
 ## Log ansehen
-Da das Log vom Service daemon nun direkt in das Syslog geschrieben wird, könnt ihr  euch das Ergebnis mit `journalctl -u homebridge.service` ansehen.
+Da das Log vom Service daemon nun direkt in das Syslog geschrieben wird, könnt ihr  euch das Ergebnis mit  
+`journalctl -u homebridge.service` ansehen.
 
 
 
