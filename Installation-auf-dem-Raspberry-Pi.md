@@ -89,11 +89,11 @@ WantedBy=multi-user.target
 Dann müssen wir dem user "pi" noch erlauben das Syslog zu nutzen:  
 `sudo usermod -a -G systemd-journal pi`
 
-Service aktivieren: `sudo systemctl enable homebridge`
+Service aktivieren: `sudo systemctl enable homebridge`  
 und starten: `sudo systemctl start homebridge`
 
 **ACHTUNG**
-*Wenn noch keine gültige config.json für homebridge existiert, startet der Service jetzt alle paar Sekunden und beendet sich wieder*
+*Wenn noch keine gültige config.json für homebridge existiert, startet der Service jetzt alle paar Sekunden und beendet sich wieder*  
 In diesem Fall einmal `sudo systemctl disable homebridge` eingeben damit die Endlosschleife beendet wird, und dann eine gültige config.json erstellen.
 
 ## Log ansehen
