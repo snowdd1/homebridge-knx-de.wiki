@@ -49,7 +49,7 @@ Ein paar grundlegende Pakete installieren:
 
 Node installieren: 
 - Paketquelle hinzufügen:  
-`curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash - `
+`curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash - `
 - und installieren:  
 `sudo apt-get install nodejs`
 
