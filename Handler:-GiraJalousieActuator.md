@@ -16,6 +16,10 @@ Die *CurrentPosition* ist aus Sicht von HomeKit nicht beschreibbar - wir bekomme
 Die *TargetPosition* ist aus Sicht von HomeKit beschreibbar (das heisst, man kann auf dem iPhone eine neue Zielposition vorgeben, so dass der Rollo diese Position anfährt), brauchen wir (mindestens) eine `Set`-Adresse. Damit das iPhone auch den Zielwert richtig anzeigt, falls wir über KNX die Position ändern, lauschen wir mit `Listen` auf der gleichen Adresse.  
 *ShutterMove* ist nicht mit einer echten HomeKit-Eigenschaft verknüpft, deshalb taucht es nicht bei den Characteristics, sondern in den KNXObjects auf - diese werden nur vom Handler beschrieben/gelesen. Wir benötigen hier nur eine hörende Adresse. Die Angabe des DPT ist zwingend und es funktioniert in diesem Handler für diese Adresse nur DPT1!  
 
+Für die Positionen gilt, und das ist fest verdrahtet: In KNX: 0% ist oben/geöffnet; 100% ist unten/geschlossen.  
+Es gibt bei diesem Add-in keine Möglichkeit die Bedeutung der Positionen umzudrehen!  
+
+
 Das Beispiel sieht daher folgendermaßen aus: 
 ###Beispiel
 ```json
