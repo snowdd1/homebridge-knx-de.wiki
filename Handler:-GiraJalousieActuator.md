@@ -1,4 +1,5 @@
-### Dieser Handler ist gedacht eine Jalousiesteuerung von Gira anzubinden.  
+### Gira Giersiepen GIRA 216100 
+Dieser Handler ist gedacht eine Jalousiesteuerung von Gira anzubinden.  
 Dies war mein erstes Beispiel für eine "komplexere" Anbindung einer Funktion die in KNX etwas anders gesteuert wird als in HomeKit.
 ### Zuordnung der Objekte
 Dabei werden die KNX-Objekte so zugeordnet:
