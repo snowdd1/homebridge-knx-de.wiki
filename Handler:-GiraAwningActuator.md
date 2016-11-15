@@ -1,4 +1,5 @@
-### Dieser Handler ist gedacht eine Jalousiesteuerung von Gira zur Steuerung einer Markise anzubinden.  
+### Gira Giersiepen GIRA 216100 
+Dieser Handler ist gedacht eine Jalousiesteuerung von Gira zur Steuerung einer Markise anzubinden.  
 Dieses Add-in basiert auf dem GiraJalousieAktor, mit einer kleinen Änderung bei der Richtung der Fahrten.
 ### Zuordnung der Objekte
 Dabei werden die KNX-Objekte so zugeordnet:
