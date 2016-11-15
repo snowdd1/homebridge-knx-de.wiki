@@ -8,4 +8,6 @@ Add-ins sollen mit einem reduzierten Satz an Java-Script-Funktionen/Routinen aus
 * [MonoStableMultivibrator/ Mono-stabile Kippschaltung](https://github.com/snowdd1/homebridge-knx/blob/master/lib/addins/MonoStableMultivibrator.js) zeigt die Verwendung eines Timer um in HomeKit einen Schalter nach Zeit wieder zurückzustellen.  
 
 ### Funktionale Add-ins  
-* [GiraAwningActuator](https://github.com/snowdd1/homebridge-knx/blob/master/lib/addins/GiraAwningActuator.js) - Gira Jalousie-Aktor mißbraucht als Markiesensteuerung
+* [GiraAwningActuator](Handler:-GiraAwningActuator) - Gira Jalousie/Markise-Aktor als Markisensteuerung [(Code)](https://github.com/snowdd1/homebridge-knx/blob/master/lib/addins/GiraAwningActuator.js)
+
+* [GiraJalousieActuator](Handler:-GiraJalousieActuator) - Gira Jalousie/Markise für Rolladensteuerung.
