@@ -1,6 +1,8 @@
 ## Was sind Add-Ins
 Add-ins sollen zwischen der Apple-Welt und unseren KNX-Geräten vermitteln, wenn die EIgenschaften sich nicht 100% direkt zuordnen lassen.  
-Add-ins sollen mit einem reduzierten Satz an Java-Script-Funktionen/Routinen auskommen, dafür steht eine kleine API (Programmierschnittstelle) bereit, Wer selber Add-Ins programmieren möchte, sollte sich die folgende Doku ansehen: [englische Handler-Doku](https://github.com/snowdd1/homebridge-knx/blob/master/handler-add-in.md)  
+Add-ins sollen mit einem reduzierten Satz an Java-Script-Funktionen/Routinen auskommen, dafür steht eine kleine API (Programmierschnittstelle) bereit.  
+
+Wer selber Add-Ins programmieren möchte, sollte sich die folgende Doku ansehen: [englische Handler-Doku](https://github.com/snowdd1/homebridge-knx/blob/master/handler-add-in.md)  
 
 ## Liste und Links zu den Seiten der verfügbaren Addins
 ###Samples
