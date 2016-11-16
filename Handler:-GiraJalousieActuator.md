@@ -2,7 +2,7 @@
 Dieser Handler ist gedacht eine Jalousiesteuerung von Gira anzubinden.  
 Dies war mein erstes Beispiel für eine "komplexere" Anbindung einer Funktion die in KNX etwas anders gesteuert wird als in HomeKit.
 ### Zuordnung der Objekte
-Dabei werden die KNX-Objekte so zugeordnet:
+Dabei werden die KNX-Objekte...
 
 | Objektfunktion in ETS | Bedeutung | DPT | Characteristic im Handler |
 | ---------------------- | -------  | ---- | -----------------  |
@@ -10,11 +10,14 @@ Dabei werden die KNX-Objekte so zugeordnet:
 | **Rückmeldung Rolladenposition** | Rückmeldung in Prozent | DPT5.001 | *CurrentPosition* |
 | **Position Rollade/Markise** | Anfahrt Position | DPT5.001 | *TargetPosition* |   
 
-pro Ausgang verwendet.  
+...pro Ausgang verwendet.  
+
 Zusätzlich werden das Characteristic `PositionState` und eine Maximallaufzeit `TimeOutSecs` als lokale Konstante benötigt. Dabei wird `PositionState` nur deklariert, aber nicht mit Gruppenadressen verknüpft. Diese Eigenschaft müssen wir nur deklarieren, damit das Add-in darauf in Richtung HomeKit schreiben kann. Die Rollolaufzeit brauchen wir, falls mal keine Positionsmeldung zurückkommt, ansonsten könnte der Status in HomeKit dauerhaft auf "öffnend" oder "schließend" stehen bleiben.  
 
 Die *CurrentPosition* ist aus Sicht von HomeKit nicht beschreibbar - wir bekommen diesen Wert nur vom Aktor, daher brauchen wir keine `Set`-Einträge.  
+
 Die *TargetPosition* ist aus Sicht von HomeKit beschreibbar (das heisst, man kann auf dem iPhone eine neue Zielposition vorgeben, so dass der Rollo diese Position anfährt), brauchen wir (mindestens) eine `Set`-Adresse. Damit das iPhone auch den Zielwert richtig anzeigt, falls wir über KNX die Position ändern, lauschen wir mit `Listen` auf der gleichen Adresse.  
+
 *ShutterMove* ist nicht mit einer echten HomeKit-Eigenschaft verknüpft, deshalb taucht es nicht bei den Characteristics, sondern in den KNXObjects auf - diese werden nur vom Handler beschrieben/gelesen. Wir benötigen hier nur eine hörende Adresse. Die Angabe des DPT ist zwingend und es funktioniert in diesem Handler für diese Adresse nur DPT1!  
 
 Für die Positionen gilt, und das ist fest verdrahtet: In KNX: 0% ist oben/geöffnet; 100% ist unten/geschlossen.  
