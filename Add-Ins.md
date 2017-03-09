@@ -17,6 +17,8 @@ Wer selber Add-Ins programmieren möchte, sollte sich die folgende Doku ansehen:
 * [Misc2000GarageDoorOpener](https://github.com/snowdd1/homebridge-knx-de/wiki/Handler:-Misc2000GarageDoorOpener) - Garagentoröffner, *danke an [Michael](https://github.com/misc2000)*  
 * [SimpleGarageDoor](https://github.com/snowdd1/homebridge-knx-de/wiki/Handler:-SimpleGarageDoor) - Garagentoröffner
 * [WindowCoveringTilt](https://github.com/snowdd1/homebridge-knx-de/wiki/Handler:-WindowCoveringTilt) - Jalousiesteuerung mit Lamellenwinkelsteuerung. *Dank an [giase82](https://github.com/giase82)*  
+* [OneWaySwitch](https://github.com/snowdd1/homebridge-knx-de/wiki/Handler:-OneWaySwitch) - Switch oder Lightbulb-Handler der nur in eine Richtung schaltet und danach in HomeKit zurückschwingt ohne (noch) ein Telegramm zu senden.
+* [RGBLight](https://github.com/snowdd1/homebridge-knx-de/wiki/Handler:-RGBLight) - Erweiterung für den ServiceType Lightbulb um eine RGB-Lichtquelle zu steuern.  Funktioniert derzeit nur mit RGB-Treibern, die 3*DPT5 für die Farben brauchen.
 
 ### Experimentelle Add-ins
-* [RGBLight](https://github.com/snowdd1/homebridge-knx-de/wiki/Handler:-RGBLight) - Erweiterung für den ServiceType Lightbulb um eine RGB-Lichtquelle zu steuern. Erster Entwurf, ungetestet, nur HomeKit in Richtung KNX, keine Rückmeldungen.  
+* leere Liste 
